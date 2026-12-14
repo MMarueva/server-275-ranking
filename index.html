@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#142d49">
+<title>Рейтинг альянсов — сервер 275</title>
+<style>
+:root{--navy:#142d49;--navy2:#1d4568;--blue:#477da5;--ice:#eaf3fb;--ice2:#dce9f4;--gold:#e7bd60;--gold2:#fff0c8;--ink:#20364c;--muted:#687e91;--white:#fff;--line:#c8d8e6;--green:#dcefe1}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:linear-gradient(180deg,#d9e9f7 0,#f1f6fb 360px,#eaf2f9 100%);min-height:100vh}
+header{padding:28px 18px 22px;background:linear-gradient(135deg,#102944,#244e73);color:white;border-bottom:4px solid var(--gold);box-shadow:0 8px 26px #17345130}
+.wrap{max-width:1180px;margin:auto}.eyebrow{letter-spacing:.16em;text-transform:uppercase;color:#d9e8f4;font-size:.78rem;font-weight:800}.brand{display:flex;align-items:center;justify-content:space-between;gap:18px}.brand h1{font-size:clamp(1.7rem,4vw,2.7rem);margin:7px 0 4px;line-height:1.05}.sub{color:#d9e8f4;font-weight:600}.datepill{border:1px solid #e8c66e;background:#fff0c81c;color:#ffe8a6;border-radius:999px;padding:10px 15px;font-weight:800;white-space:nowrap}
+main{padding:22px 16px 52px}.hero{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 18px}.stat,.panel{background:#ffffffed;border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 24px #23425d0d}.stat{padding:16px 18px}.stat small{display:block;color:var(--muted);font-weight:700}.stat strong{font-size:1.55rem;color:var(--navy);display:block;margin-top:3px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.tab{border:1px solid var(--line);background:#fff;color:var(--navy);padding:11px 16px;border-radius:999px;font-weight:800;cursor:pointer}.tab.active{background:var(--navy);color:#fff;border-color:var(--gold);box-shadow:0 3px 0 var(--gold)}
+.panel{padding:18px;margin:14px 0}.panelhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:14px}.panel h2{margin:0;color:var(--navy);font-size:1.25rem}.hint{color:var(--muted);font-size:.88rem}
+.search{width:100%;max-width:330px;border:1px solid var(--line);border-radius:12px;padding:11px 13px;font:inherit;background:#f8fbfe;color:var(--ink)}
+.tablewrap{overflow-x:auto}table{border-collapse:separate;border-spacing:0;width:100%;min-width:760px;font-variant-numeric:tabular-nums}th{text-align:left;padding:12px 10px;background:var(--navy2);color:white;font-size:.78rem;letter-spacing:.04em;white-space:nowrap}th:first-child{border-radius:10px 0 0 10px}th:last-child{border-radius:0 10px 10px 0}td{padding:12px 10px;border-bottom:1px solid #e5edf4;font-weight:650}tbody tr:nth-child(even){background:#f1f6fb}tbody tr:first-child{background:#fff3d4}tbody tr:nth-child(2){background:#f0f4f8}tbody tr:nth-child(3){background:#faeadf}.rank{font-weight:900;color:var(--navy);width:60px}.tag{font-weight:900;color:var(--navy)}.points{font-weight:900;color:#795711}.pill{display:inline-block;background:var(--ice2);padding:4px 8px;border-radius:8px;font-size:.86rem}.summary{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-weight:700;margin:14px 2px 0}.method{display:grid;grid-template-columns:1fr 1fr;gap:12px}.method article{background:#f2f7fb;border:1px solid #dce8f2;border-radius:14px;padding:15px}.method h3{margin:0 0 8px;color:var(--navy)}.method p{margin:6px 0;line-height:1.5}.foot{text-align:center;color:var(--muted);font-size:.85rem;padding:16px}
+.hidden{display:none!important}.bar{height:8px;border-radius:99px;background:#e3edf5;overflow:hidden;margin-top:6px}.bar>i{display:block;height:100%;background:linear-gradient(90deg,#477da5,#76a8c9);border-radius:99px}.gold{color:#805b13}.kvkbar{background:linear-gradient(90deg,#4b8b7b,#79b49e)}
+@media(max-width:700px){.brand{align-items:flex-start;flex-direction:column}.datepill{font-size:.8rem}.hero{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:span 2}.panel{padding:13px}.panelhead{align-items:stretch;flex-direction:column}.search{max-width:none}.method{grid-template-columns:1fr}.tabs{display:grid;grid-template-columns:1fr 1fr}.tab{padding:10px 7px;font-size:.86rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap brand"><div><div class="eyebrow">Alliance ranking • Realm 275</div><h1>Рейтинг альянсов</h1><div class="sub">Эра Возрождения + КВК</div></div><div class="datepill" id="date">Данные на 13 декабря</div></div></header>
+<main class="wrap">
+<section class="hero">
+ <div class="stat"><small>Альянсов в рейтинге Эры</small><strong id="eraCount">26</strong></div>
+ <div class="stat"><small>Альянсов в рейтинге КВК</small><strong id="kvkCount">10</strong></div>
+ <div class="stat"><small>Игроков сервера в ТОП-100 КВК</small><strong id="playerCount">55</strong></div>
+</section>
+<nav class="tabs" aria-label="Разделы рейтинга">
+ <button class="tab active" data-tab="overall">🏆 Общий рейтинг</button>
+ <button class="tab" data-tab="kvk">⚔️ Рейтинг КВК</button>
+ <button class="tab" data-tab="era">👑 Рейтинг Эры</button>
+ <button class="tab" data-tab="rules">ℹ️ Методика</button>
+</nav>
+<section id="overall" class="view panel">
+ <div class="panelhead"><div><h2>Общий рейтинг альянсов</h2><div class="hint">Сумма очков Эры и КВК</div></div><input class="search" data-search="overall" placeholder="Найти альянс или тег…"></div>
+ <div class="tablewrap"><table><thead><tr><th>Место</th><th>Альянс</th><th>Эра: место</th><th>Очки Эры</th><th>КВК: место</th><th>Очки КВК</th><th>Итого</th></tr></thead><tbody id="overallBody"></tbody></table></div>
+ <div class="summary"><span>Правило равенства: выше альянс с лучшим местом в КВК.</span></div>
+</section>
+<section id="kvk" class="view panel hidden">
+ <div class="panelhead"><div><h2>Рейтинг КВК</h2><div class="hint">Сумма очков игроков сервера 275 в ТОП-100</div></div><input class="search" data-search="kvk" placeholder="Найти альянс или тег…"></div>
+ <div class="tablewrap"><table><thead><tr><th>Место</th><th>Альянс</th><th>Сумма очков игроков</th><th>Игроков в ТОП-100</th><th>Очки рейтинга</th></tr></thead><tbody id="kvkBody"></tbody></table></div>
+ <div class="summary"><span>Всего: 55 игроков</span><span>10 альянсов</span><span>385 448 227 очков игроков</span></div>
+</section>
+<section id="era" class="view panel hidden">
+ <div class="panelhead"><div><h2>Рейтинг Эры Возрождения</h2><div class="hint">Альянсы сервера 275 в общем ТОП-500</div></div><input class="search" data-search="era" placeholder="Найти альянс или тег…"></div>
+ <div class="tablewrap"><table><thead><tr><th>№ в выборке</th><th>Альянс</th><th>Место в ТОП-500</th><th>Очки Эры</th><th>Очки рейтинга</th></tr></thead><tbody id="eraBody"></tbody></table></div>
+ <div class="summary"><span>В выборке: 26 альянсов сервера 275</span><span>Место в ТОП-500 — исходная позиция в общем рейтинге игры.</span></div>
+</section>
+<section id="rules" class="view panel hidden">
+ <h2>Как формируется рейтинг</h2><div class="hint" style="margin:5px 0 16px">Источники и правила расчёта</div>
+ <div class="method">
+  <article><h3>⚔️ Рейтинг КВК</h3><p><b>Источник:</b> Война королевств → Королевский переполох → Ранг.</p><p>Из общего ТОП-100 отбираются игроки сервера 275. Игроки группируются по альянсам; суммируются очки игроков и считается число участников альянса в ТОП-100.</p><p>По сумме очков формируется рейтинг альянсов КВК.</p></article>
+  <article><h3>👑 Рейтинг Эры</h3><p><b>Источник:</b> Эра Возрождения → Состязания эры → Рейтинги.</p><p>Из общего ТОП-500 отбираются альянсы сервера 275. Для каждого сохраняются его позиция в ТОП-500 и очки Эры.</p><p>По очкам Эры формируется рейтинг альянсов.</p></article>
+  <article><h3>⭐ Начисление очков</h3><p>В каждом из двух рейтингов: 1-е место — 100 очков, 2-е — 99, 3-е — 98 и далее по убыванию на 1 очко за каждое место.</p><p>Если альянса нет в рейтинге КВК, он получает 0 очков КВК.</p></article>
+  <article><h3>🏆 Общий рейтинг</h3><p><b>Итог = очки Эры + очки КВК.</b></p><p>Чем больше сумма, тем выше альянс. При равной сумме преимущество получает альянс с более высоким местом в КВК.</p></article>
+ </div>
+</section>
+<div class="foot">Сервер 275 • рейтинги альянсов • данные на 13 декабря</div>
+</main>
+<script>
+let DATA={};
+async function init(){
+ const r=await fetch('./data.json'); DATA=await r.json();
+ document.getElementById('date').textContent='Данные на '+DATA.date;
+ document.getElementById('eraCount').textContent=DATA.eraRows.length;
+ document.getElementById('kvkCount').textContent=DATA.kvkRows.length;
+ document.getElementById('playerCount').textContent=DATA.kvkRows.reduce((s,x)=>s+x.players,0);
+ renderAll();
+}
+function renderAll(){
+ const a=DATA.alliances;
+ document.getElementById('overallBody').innerHTML=a.map(x=>`<tr data-key="${(x.tag+' '+x.name).toLowerCase()}"><td class="rank">${x.overallRank}</td><td><span class="tag">${x.tag}</span><div class="hint">${x.name}</div></td><td>${x.eraRank}</td><td>${x.eraPoints}</td><td>${x.kvkRank??'—'}</td><td>${x.kvkPoints}</td><td class="points">${x.total}</td></tr>`).join('');
+ const k=DATA.kvkRows;
+ document.getElementById('kvkBody').innerHTML=k.map(x=>`<tr data-key="${x.tag.toLowerCase()}"><td class="rank">${x.rank}</td><td class="tag">${x.tag}</td><td>${x.score.toLocaleString('ru-RU')}</td><td>${x.players}</td><td class="points">${x.points}</td></tr>`).join('');
+ document.getElementById('eraBody').innerHTML=DATA.eraRows.map((x,i)=>`<tr data-key="${(x[0]+' '+x[1]).toLowerCase()}"><td>${i+1}</td><td><span class="tag">${x[0]}</span><div class="hint">${x[1]}</div></td><td>${x[2]}</td><td>${x[3]}</td><td class="points">${100-i}</td></tr>`).join('');
+}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));
+ document.querySelectorAll('.view').forEach(x=>x.classList.toggle('hidden',x.id!==b.dataset.tab));
+}));
+document.querySelectorAll('[data-search]').forEach(input=>input.addEventListener('input',()=>{
+ const target=document.getElementById(input.dataset.search+'Body'), q=input.value.toLowerCase().trim();
+ target.querySelectorAll('tr').forEach(tr=>tr.classList.toggle('hidden',!tr.dataset.key.includes(q)));
+}));
+init().catch(()=>{document.querySelector('main').insertAdjacentHTML('afterbegin','<div class="panel">Не удалось загрузить data.json. Проверьте, что оба файла сайта находятся в одной папке.</div>')});
+</script>
+</body></html>
