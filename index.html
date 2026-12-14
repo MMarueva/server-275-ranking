@@ -6,98 +6,86 @@
 <meta name="theme-color" content="#142d49">
 <title>Рейтинг альянсов — сервер 275</title>
 <style>
-:root{--navy:#142d49;--navy2:#214d70;--blue:#477da5;--ice:#eaf3fb;--gold:#e7bd60;--ink:#20364c;--muted:#687e91;--line:#c8d8e6}
+:root{--navy:#142d49;--navy2:#214d70;--blue:#477da5;--gold:#e7bd60;--ink:#20364c;--muted:#71869a;--line:#c8d8e6}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:12px}body{margin:0;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:linear-gradient(180deg,#d9e9f7 0,#f1f6fb 360px,#eaf2f9 100%);min-height:100vh}
-.wrap{max-width:1120px;margin:auto;padding:0 16px}header{padding:27px 0 22px;background:linear-gradient(135deg,#102944,#244e73);color:white;border-bottom:4px solid var(--gold)}
-.brand{display:flex;align-items:center;justify-content:space-between;gap:14px}.eyebrow{letter-spacing:.15em;text-transform:uppercase;color:#d9e8f4;font-size:.76rem;font-weight:800}.brand h1{font-size:clamp(1.8rem,4vw,2.7rem);margin:7px 0 4px;line-height:1.05}.sub{color:#d9e8f4;font-weight:600}.datepill{border:1px solid #e8c66e;background:#fff0c81c;color:#ffe8a6;border-radius:999px;padding:9px 13px;font-weight:800;white-space:nowrap}
-nav{display:flex;gap:8px;flex-wrap:wrap;padding-top:18px}.navlink{color:white;text-decoration:none;border:1px solid #ffffff50;background:#ffffff12;border-radius:999px;padding:9px 13px;font-weight:800;font-size:.88rem}
-main{padding-top:18px;padding-bottom:45px}.intro,.section{background:#ffffffed;border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 24px #23425d0d}.intro{padding:15px 17px;margin-bottom:14px;line-height:1.5}.intro b{color:var(--navy)}
-.section{padding:19px;margin:15px 0;scroll-margin-top:12px}.sectionhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:12px}.section h2{margin:0;color:var(--navy);font-size:clamp(1.2rem,3vw,1.6rem)}.lead{color:var(--muted);margin-top:4px}.step{flex:0 0 auto;background:var(--navy);color:#fff;border:2px solid var(--gold);border-radius:999px;padding:6px 11px;font-weight:900;font-size:.84rem}
-.source{background:#f1f6fb;border-left:4px solid var(--blue);border-radius:10px;padding:10px 12px;margin:10px 0 13px;line-height:1.45}
-.explain{background:#f5f8fc;border:1px solid #dce8f2;border-radius:12px;padding:12px 14px;line-height:1.5;margin:10px 0 13px}
-.search{width:100%;max-width:340px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:inherit;background:#f8fbfe;color:var(--ink);margin:3px 0 11px}
-table{border-collapse:separate;border-spacing:0;width:100%;font-variant-numeric:tabular-nums}th{text-align:left;padding:11px 9px;background:var(--navy2);color:white;font-size:.77rem;white-space:nowrap}th:first-child{border-radius:9px 0 0 9px}th:last-child{border-radius:0 9px 9px 0}td{padding:11px 9px;border-bottom:1px solid #e5edf4;font-weight:650}tbody tr:nth-child(even){background:#f1f6fb}tbody tr:first-child{background:#fff3d4}tbody tr:nth-child(2){background:#f0f4f8}tbody tr:nth-child(3){background:#faeadf}.tag{font-weight:900;color:var(--navy)}.muted{color:var(--muted);font-size:.82rem}.gold{color:#795711;font-weight:900}.tablewrap{overflow:visible}
-.method{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0}.method article{background:#f2f7fb;border:1px solid #dce8f2;border-radius:12px;padding:13px}.method h3{margin:0 0 6px;color:var(--navy);font-size:1rem}.method p{margin:5px 0;line-height:1.48;font-size:.92rem}
-.final-banner{background:linear-gradient(120deg,#142d49,#28577c);color:#fff;border:2px solid var(--gold);border-radius:14px;padding:15px;margin:10px 0 13px;line-height:1.5}.final-banner b{color:#ffe8a6}.summary{display:flex;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:.86rem;font-weight:700;margin-top:11px}.foot{text-align:center;color:var(--muted);font-size:.82rem;padding:16px}
-@media(max-width:700px){
- .wrap{padding:0 10px}header{padding:20px 0 17px}.brand{align-items:flex-start;flex-direction:column}.datepill{font-size:.78rem;padding:7px 10px}nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding-top:14px}.navlink{text-align:center;font-size:.75rem;padding:9px 3px}
- main{padding-top:11px}.intro{padding:12px;font-size:.88rem}.section{padding:11px;margin:11px 0;border-radius:14px}.sectionhead{gap:7px}.section h2{font-size:1.12rem}.lead{font-size:.8rem}.step{font-size:.75rem;padding:5px 8px}.source,.explain{font-size:.85rem;padding:9px 10px}.search{max-width:none;padding:9px 10px;font-size:.88rem}
- .tablewrap{overflow:visible}table{display:block;width:100%}thead{display:none}tbody{display:grid;gap:7px}tbody tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 9px;padding:7px 9px;border:1px solid #dce7f0;border-radius:10px;background:#fff!important;box-shadow:0 2px 6px #193b5710;min-width:0}tbody tr:nth-child(1){background:#fff5d9!important;border-color:#ead49a}tbody tr:nth-child(2){background:#f4f7fa!important}tbody tr:nth-child(3){background:#fff0e7!important}
- td{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:5px 2px;border:0;font-size:.83rem;line-height:1.2;overflow-wrap:anywhere}td::before{content:attr(data-label);color:#71869a;font-size:.64rem;font-weight:750;line-height:1.15;margin-bottom:3px}td.alliance{grid-column:span 2;flex-direction:row;align-items:center;gap:8px}td.alliance::before{min-width:50px;margin:0}td.alliance .tag{font-size:.95rem}td.alliance .muted{font-size:.74rem}td.total{background:#fff0c8;border-radius:7px;padding:7px 8px;margin:3px 0}
- .method{grid-template-columns:1fr;gap:7px}.method article{padding:10px}.method p{font-size:.85rem}.summary{font-size:.76rem;gap:7px}
+.wrap{max-width:1080px;margin:auto;padding:0 14px}
+header{padding:24px 0 20px;background:linear-gradient(135deg,#102944,#244e73);color:white;border-bottom:4px solid var(--gold)}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}.eyebrow{letter-spacing:.14em;text-transform:uppercase;color:#d9e8f4;font-size:.74rem;font-weight:800}.brand h1{font-size:clamp(1.7rem,4vw,2.6rem);margin:6px 0 3px;line-height:1.05}.sub{color:#d9e8f4;font-weight:600}.datepill{border:1px solid #e8c66e;background:#fff0c81c;color:#ffe8a6;border-radius:999px;padding:8px 11px;font-weight:800;white-space:nowrap;font-size:.86rem}
+nav{display:flex;gap:7px;flex-wrap:wrap;padding-top:16px}.navlink{color:white;text-decoration:none;border:1px solid #ffffff50;background:#ffffff12;border-radius:999px;padding:8px 12px;font-weight:800;font-size:.86rem}
+main{padding-top:15px;padding-bottom:38px}.intro,.section{background:#ffffffed;border:1px solid var(--line);border-radius:16px;box-shadow:0 7px 20px #23425d0d}.intro{padding:13px 15px;margin-bottom:12px;line-height:1.45}.intro b{color:var(--navy)}
+.section{padding:16px;margin:12px 0;scroll-margin-top:10px}.sectionhead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:10px}.section h2{margin:0;color:var(--navy);font-size:clamp(1.15rem,3vw,1.5rem)}.lead{color:var(--muted);margin-top:3px;font-size:.9rem}.step{flex:0 0 auto;background:var(--navy);color:#fff;border:2px solid var(--gold);border-radius:999px;padding:5px 9px;font-weight:900;font-size:.78rem}
+.source,.explain{border-radius:9px;padding:9px 11px;margin:9px 0 11px;line-height:1.4;font-size:.9rem}.source{background:#f1f6fb;border-left:4px solid var(--blue)}.explain{background:#f5f8fc;border:1px solid #dce8f2}
+.tablewrap{width:100%;overflow:visible}table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-variant-numeric:tabular-nums}th{background:var(--navy2);color:white;text-align:left;padding:9px 7px;font-size:.78rem;line-height:1.15;overflow-wrap:anywhere}th:first-child{border-radius:8px 0 0 8px}th:last-child{border-radius:0 8px 8px 0}td{padding:9px 7px;border-bottom:1px solid #e5edf4;font-size:.9rem;font-weight:650;line-height:1.2;overflow-wrap:anywhere}tbody tr:nth-child(even){background:#f1f6fb}tbody tr:first-child{background:#fff3d4}tbody tr:nth-child(2){background:#f0f4f8}tbody tr:nth-child(3){background:#faeadf}.rank{text-align:center;font-weight:900;color:var(--navy)}.tag{font-weight:900;color:var(--navy);white-space:nowrap}.alliance-name{display:block;color:var(--muted);font-size:.76rem;font-weight:600;margin-top:2px;line-height:1.1}.num{text-align:right;white-space:nowrap}.points{font-weight:900;color:#795711}.method{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:11px 0}.method article{background:#f2f7fb;border:1px solid #dce8f2;border-radius:11px;padding:11px}.method h3{margin:0 0 5px;color:var(--navy);font-size:.96rem}.method p{margin:4px 0;line-height:1.42;font-size:.88rem}
+.final-banner{background:linear-gradient(120deg,#142d49,#28577c);color:#fff;border:2px solid var(--gold);border-radius:12px;padding:13px;margin:9px 0 11px;line-height:1.45;font-size:.92rem}.final-banner b{color:#ffe8a6}.summary{display:flex;gap:9px;flex-wrap:wrap;color:var(--muted);font-size:.82rem;font-weight:700;margin-top:9px}.foot{text-align:center;color:var(--muted);font-size:.8rem;padding:14px}
+@media(max-width:600px){
+ .wrap{padding:0 8px}header{padding:18px 0 15px}.brand{align-items:flex-start;flex-direction:column;gap:8px}.brand h1{font-size:1.72rem}.eyebrow{font-size:.67rem}.sub{font-size:.9rem}.datepill{font-size:.76rem;padding:6px 9px}
+ nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding-top:12px}.navlink{text-align:center;font-size:.72rem;padding:8px 2px}
+ main{padding-top:9px}.intro{padding:10px 11px;font-size:.82rem}.section{padding:9px;margin:9px 0;border-radius:12px}.sectionhead{gap:5px;margin-bottom:7px}.section h2{font-size:1.04rem}.lead{font-size:.75rem}.step{font-size:.68rem;padding:4px 7px}
+ .source,.explain{font-size:.78rem;padding:7px 8px;margin:7px 0 8px}.tablewrap{overflow:visible}
+ table{width:100%;table-layout:fixed}th{font-size:.66rem;padding:6px 3px;line-height:1.08}td{font-size:.76rem;padding:7px 3px;line-height:1.12}
+ .rank{text-align:center}.tag{font-size:.78rem}.alliance-name{font-size:.65rem;margin-top:1px}
+ .method{grid-template-columns:1fr;gap:6px;margin:8px 0}.method article{padding:8px}.method h3{font-size:.86rem}.method p{font-size:.78rem}
+ .final-banner{font-size:.8rem;padding:9px}.summary{font-size:.7rem;gap:6px}
+}
+@media(max-width:370px){
+ .wrap{padding:0 6px}.section{padding:7px}
+ th{font-size:.61rem;padding:5px 2px}td{font-size:.69rem;padding:6px 2px}
+ .tag{font-size:.71rem}.alliance-name{font-size:.6rem}
 }
 </style>
 </head>
 <body>
 <header><div class="wrap">
- <div class="brand"><div><div class="eyebrow">Alliance ranking • Realm 275</div><h1>Рейтинг альянсов</h1><div class="sub">Сервер 275 · КВК и Эра Возрождения</div></div><div class="datepill" id="date">Данные на 13 декабря</div></div>
+ <div class="brand"><div><div class="eyebrow">Alliance ranking • Server 275</div><h1>Рейтинг альянсов</h1><div class="sub">Сервер 275 · КВК и Эра Возрождения</div></div><div class="datepill" id="date">Данные на 13 декабря</div></div>
  <nav><a class="navlink" href="#kvk">⚔️ КВК</a><a class="navlink" href="#era">👑 Эра</a><a class="navlink" href="#overall">🏆 Общий рейтинг</a></nav>
 </div></header>
 <main class="wrap">
- <div class="intro"><b>Как устроен рейтинг?</b> Ниже отдельно показаны исходные результаты КВК и Эры. В финальном разделе эти два рейтинга переводятся в баллы и складываются.</div>
+ <div class="intro"><b>Как устроен рейтинг?</b> Сначала показаны результаты КВК и Эры. В финальном разделе баллы за места в этих двух рейтингах складываются.</div>
 
  <section id="kvk" class="section">
   <div class="sectionhead"><div><h2>⚔️ Рейтинг КВК</h2><div class="lead">Итог войны королевств · сервер 275</div></div><span class="step">01 / 03</span></div>
-  <div class="source"><b>Источник в игре:</b> Война королевств → Королевский переполох → Ранг.</div>
-  <div class="explain"><b>Как сделана выборка:</b> из общего ТОП-100 отобраны игроки сервера 275. Они сгруппированы по альянсам. В таблице показаны сумма очков всех игроков альянса, попавших в ТОП-100, и количество таких игроков.</div>
-  <input class="search" data-search="kvk" placeholder="Найти альянс или тег…">
-  <div class="tablewrap"><table><thead><tr><th>Место</th><th>Альянс</th><th>Сумма очков игроков</th><th>Игроков в ТОП-100</th></tr></thead><tbody id="kvkBody"></tbody></table></div>
+  <div class="source"><b>Источник:</b> Война королевств → Королевский переполох → Ранг.</div>
+  <div class="explain"><b>Выборка:</b> из общего ТОП-100 отобраны игроки сервера 275. Они сгруппированы по альянсам. Показаны сумма очков игроков альянса в ТОП-100 и количество этих игроков.</div>
+  <div class="tablewrap"><table><colgroup><col style="width:7%"><col style="width:23%"><col style="width:48%"><col style="width:22%"></colgroup><thead><tr><th></th><th>Альянс</th><th>Сумма очков</th><th>Игроков</th></tr></thead><tbody id="kvkBody"></tbody></table></div>
   <div class="summary" id="kvkSummary"></div>
  </section>
 
  <section id="era" class="section">
-  <div class="sectionhead"><div><h2>👑 Рейтинг Эры Возрождения</h2><div class="lead">Результаты альянсов сервера 275 в общем ТОП-500</div></div><span class="step">02 / 03</span></div>
-  <div class="source"><b>Источник в игре:</b> Эра Возрождения → Состязания эры → Рейтинги.</div>
-  <div class="explain"><b>Как сделана выборка:</b> из общего ТОП-500 отобраны альянсы сервера 275. Для каждого указаны его фактическое место в ТОП-500 и набранные очки Эры.</div>
-  <input class="search" data-search="era" placeholder="Найти альянс или тег…">
-  <div class="tablewrap"><table><thead><tr><th>№ в выборке</th><th>Альянс</th><th>Место в ТОП-500</th><th>Очки Эры</th></tr></thead><tbody id="eraBody"></tbody></table></div>
-  <div class="summary"><span>В выборке: 26 альянсов сервера 275.</span><span>Место в ТОП-500 — исходная позиция из игрового рейтинга.</span></div>
+  <div class="sectionhead"><div><h2>👑 Рейтинг Эры Возрождения</h2><div class="lead">Альянсы сервера 275 в общем ТОП-500</div></div><span class="step">02 / 03</span></div>
+  <div class="source"><b>Источник:</b> Эра Возрождения → Состязания эры → Рейтинги.</div>
+  <div class="explain"><b>Выборка:</b> из общего ТОП-500 отобраны альянсы сервера 275. Указаны фактическое место каждого альянса в ТОП-500 и его очки Эры.</div>
+  <div class="tablewrap"><table><colgroup><col style="width:31%"><col style="width:31%"><col style="width:38%"></colgroup><thead><tr><th>Альянс</th><th>Место в ТОП-500</th><th>Очки Эры</th></tr></thead><tbody id="eraBody"></tbody></table></div>
+  <div class="summary"><span>В выборке — 26 альянсов сервера 275.</span></div>
  </section>
 
  <section id="overall" class="section">
-  <div class="sectionhead"><div><h2>🏆 Общий рейтинг альянсов</h2><div class="lead">Итоговый результат по двум событиям</div></div><span class="step">03 / 03</span></div>
-  <div class="final-banner"><b>Как начисляются баллы:</b> в каждом рейтинге 1-е место получает 100 баллов, 2-е — 99, 3-е — 98 и далее на 1 балл меньше за каждое следующее место.<br><b>Общий результат = баллы КВК + баллы Эры.</b></div>
-  <div class="method">
-   <article><h3>Баллы КВК</h3><p>Места альянсов определяются по сумме очков игроков из ТОП-100. За место начисляются баллы по шкале 100, 99, 98…</p></article>
-   <article><h3>Баллы Эры</h3><p>Альянсы из выборки ТОП-500 ранжируются по очкам Эры. За место в этом рейтинге начисляются баллы по той же шкале.</p></article>
-  </div>
-  <div class="explain"><b>Правило при равной сумме:</b> выше ставится альянс, занявший более высокое место в рейтинге КВК. Если альянса нет в рейтинге КВК, он получает 0 баллов КВК.</div>
-  <input class="search" data-search="overall" placeholder="Найти альянс или тег…">
-  <div class="tablewrap"><table><thead><tr><th>Итоговое место</th><th>Альянс</th><th>Место КВК</th><th>Баллы КВК</th><th>Место Эры</th><th>Баллы Эры</th><th>Сумма</th></tr></thead><tbody id="overallBody"></tbody></table></div>
-  <div class="summary"><span>В общий рейтинг включены 26 альянсов выборки Эры.</span><span>Отсутствие в КВК = 0 баллов КВК.</span></div>
+  <div class="sectionhead"><div><h2>🏆 Общий рейтинг альянсов</h2><div class="lead">Итог по двум событиям</div></div><span class="step">03 / 03</span></div>
+  <div class="final-banner"><b>Начисление баллов:</b> в каждом рейтинге 1-е место — 100 баллов, 2-е — 99, 3-е — 98 и далее на 1 балл меньше за каждое место.<br><b>Общий результат = баллы КВК + баллы Эры.</b></div>
+  <div class="explain"><b>Если сумма равна:</b> выше ставится альянс с лучшим местом в КВК. Если альянса нет в рейтинге КВК, он получает 0 баллов КВК.</div>
+  <div class="tablewrap"><table><colgroup><col style="width:7%"><col style="width:25%"><col style="width:15%"><col style="width:15%"><col style="width:15%"><col style="width:23%"></colgroup><thead><tr><th></th><th>Альянс</th><th>Место КВК</th><th>Баллы КВК</th><th>Баллы Эры</th><th>Итого</th></tr></thead><tbody id="overallBody"></tbody></table></div>
+  <div class="summary"><span>В общий рейтинг включены 26 альянсов выборки Эры.</span></div>
  </section>
- <div class="foot">Сервер 275 · данные на 13 декабря · рейтинг для ознакомления</div>
+ <div class="foot">Сервер 275 · данные на 13 декабря</div>
 </main>
 <script>
-const num=n=>Number(n||0).toLocaleString('ru-RU');
-const pts=(row,i)=>Number(row.ratingPoints ?? row.points ?? (101-Number(row.rank||i+1)));
-let DATA;
+const fmt=n=>Number(n||0).toLocaleString('ru-RU');
+const getPts=(x,i)=>Number(x.ratingPoints ?? x.points ?? (101-Number(x.rank||i+1)));
 async function init(){
- const response=await fetch('./data.json?v=3',{cache:'no-store'});
- if(!response.ok) throw new Error('HTTP '+response.status);
- DATA=await response.json();
- if(!Array.isArray(DATA.kvkRows)||!Array.isArray(DATA.eraRows)) throw new Error('Некорректная структура data.json');
- document.getElementById('date').textContent='Данные на '+(DATA.date||'');
- render();
+ const res=await fetch('./data.json?v=4',{cache:'no-store'});
+ if(!res.ok)throw new Error('data.json '+res.status);
+ const D=await res.json();
+ document.getElementById('date').textContent='Данные на '+D.date;
+ const kvk=D.kvkRows.map((x,i)=>({...x,rank:Number(x.rank||i+1),ratingPoints:getPts(x,i)}));
+ const era=D.eraRows.map((x,i)=>({...x,rank:Number(x.rank||i+1),ratingPoints:getPts(x,i)}));
+ document.getElementById('kvkBody').innerHTML=kvk.map((x,i)=>`<tr><td class="rank">${i+1}</td><td><span class="tag">${x.tag}</span></td><td class="num">${fmt(x.score)}</td><td class="num">${x.players}</td></tr>`).join('');
+ document.getElementById('eraBody').innerHTML=era.map(x=>`<tr><td><span class="tag">${x.tag}</span><span class="alliance-name">${x.name}</span></td><td class="num">${x.top500}</td><td class="num">${fmt(x.raw)}</td></tr>`).join('');
+ const km=new Map(kvk.map(x=>[x.tag,x]));
+ const all=era.map(e=>{const k=km.get(e.tag);return {tag:e.tag,name:e.name,kvkRank:k?k.rank:null,kvkPoints:k?k.ratingPoints:0,eraPoints:e.ratingPoints,total:e.ratingPoints+(k?k.ratingPoints:0)};});
+ all.sort((a,b)=>b.total-a.total||(a.kvkRank??999)-(b.kvkRank??999));
+ document.getElementById('overallBody').innerHTML=all.map((x,i)=>`<tr><td class="rank">${i+1}</td><td><span class="tag">${x.tag}</span><span class="alliance-name">${x.name}</span></td><td class="num">${x.kvkRank??'—'}</td><td class="num">${x.kvkPoints}</td><td class="num">${x.eraPoints}</td><td class="num points">${x.total}</td></tr>`).join('');
+ const players=kvk.reduce((s,x)=>s+Number(x.players||0),0);
+ document.getElementById('kvkSummary').textContent=`В ТОП-100: ${players} игроков сервера · ${kvk.length} альянсов.`;
 }
-function render(){
- const kvk=DATA.kvkRows.map((x,i)=>({...x,rank:Number(x.rank||i+1),ratingPoints:pts(x,i)}));
- const era=DATA.eraRows.map((x,i)=>({...x,rank:Number(x.rank||i+1),ratingPoints:pts(x,i)}));
- document.getElementById('kvkBody').innerHTML=kvk.map(x=>`<tr data-key="${x.tag.toLowerCase()}"><td class="rank" data-label="Место">${x.rank}</td><td class="alliance" data-label="Альянс"><span class="tag">${x.tag}</span></td><td data-label="Сумма очков игроков">${num(x.score)}</td><td data-label="Игроков в ТОП-100">${x.players}</td></tr>`).join('');
- document.getElementById('eraBody').innerHTML=era.map(x=>`<tr data-key="${(x.tag+' '+x.name).toLowerCase()}"><td class="rank" data-label="№ в выборке">${x.rank}</td><td class="alliance" data-label="Альянс"><span class="tag">${x.tag}</span><span class="muted">${x.name}</span></td><td data-label="Место в ТОП-500">${x.top500}</td><td data-label="Очки Эры">${num(x.raw)}</td></tr>`).join('');
- const kmap=new Map(kvk.map(x=>[x.tag,x]));
- const all=era.map(e=>{const k=kmap.get(e.tag);return {tag:e.tag,name:e.name,eraRank:e.rank,eraPoints:e.ratingPoints,kvkRank:k?k.rank:null,kvkPoints:k?k.ratingPoints:0,total:e.ratingPoints+(k?k.ratingPoints:0)};});
- all.sort((a,b)=>b.total-a.total || (a.kvkRank??999)-(b.kvkRank??999) || a.eraRank-b.eraRank);
- document.getElementById('overallBody').innerHTML=all.map((x,i)=>`<tr data-key="${(x.tag+' '+x.name).toLowerCase()}"><td class="rank" data-label="Итоговое место">${i+1}</td><td class="alliance" data-label="Альянс"><span class="tag">${x.tag}</span><span class="muted">${x.name}</span></td><td data-label="Место КВК">${x.kvkRank??'—'}</td><td data-label="Баллы КВК">${x.kvkPoints}</td><td data-label="Место Эры">${x.eraRank}</td><td data-label="Баллы Эры">${x.eraPoints}</td><td class="total gold" data-label="Сумма">${x.total}</td></tr>`).join('');
- const count=kvk.reduce((s,x)=>s+Number(x.players||0),0), score=kvk.reduce((s,x)=>s+Number(x.score||0),0);
- document.getElementById('kvkSummary').innerHTML=`<span>${count} игроков сервера в ТОП-100</span><span>${kvk.length} альянсов</span><span>${num(score)} очков игроков суммарно</span>`;
-}
-document.querySelectorAll('[data-search]').forEach(input=>input.addEventListener('input',()=>{
- const target=document.getElementById(input.dataset.search+'Body'),q=input.value.toLowerCase().trim();
- target.querySelectorAll('tr').forEach(tr=>tr.classList.toggle('hidden',!tr.dataset.key.includes(q)));
-}));
-init().catch(err=>{
- document.querySelector('main').insertAdjacentHTML('afterbegin','<div class="intro"><b>Не удалось загрузить данные.</b> Обновите страницу через несколько минут. Если ошибка повторится, проверьте наличие data.json в корне репозитория. ('+String(err.message||err)+')</div>');
-});
+init().catch(err=>{document.querySelector('main').insertAdjacentHTML('afterbegin','<div class="intro"><b>Не удалось загрузить данные.</b> Проверьте файл data.json. '+err.message+'</div>')});
 </script>
 </body></html>
